@@ -1,0 +1,14 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Real files (uploaded images) are served directly, everything else goes to the router
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^ index.php [QSA,L]
+</IfModule>
+
+# Never serve internal files directly
+<FilesMatch "^(config\.php|.*\.sql|.*\.log)$">
+  Require all denied
+</FilesMatch>
