@@ -1,0 +1,58 @@
+name: dharm_core
+description: Shared code for the Astrovani user and pandit apps (API, models, theme, UI kit, chat, calls, live chat).
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  intl: any
+  cached_network_image: ^3.4.1
+  agora_rtc_engine: ^6.3.2
+  permission_handler: ^11.3.1
+  image_picker: ^1.1.2
+  google_sign_in: ^7.2.0
+  path_provider: ^2.1.6
+  firebase_core: ^5.1.0
+  firebase_messaging: ^17.0.1
+  share_plus: ^13.3.1
+  url_launcher: ^6.3.3
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  assets:
+    - assets/brand/
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: fonts/Poppins-Regular.ttf
+        - asset: fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: fonts/Poppins-ExtraBold.ttf
+          weight: 800
+    - family: HindVadodara
+      fonts:
+        - asset: fonts/HindVadodara-Regular.ttf
+        - asset: fonts/HindVadodara-Medium.ttf
+          weight: 500
+        - asset: fonts/HindVadodara-SemiBold.ttf
+          weight: 600
+        - asset: fonts/HindVadodara-Bold.ttf
+          weight: 700
+    - family: PlayfairDisplay
+      fonts:
+        - asset: fonts/PlayfairDisplay-Variable.ttf

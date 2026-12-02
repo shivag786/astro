@@ -1,0 +1,27 @@
+name: dharmsetu_pandit
+description: DharmSetu Pandit - take chats & video calls, manage pooja bookings, go live for satsang.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dharm_core:
+    path: ../dharm_core
+  provider: ^6.1.2
+  intl: any
+  agora_rtc_engine: ^6.3.2
+  permission_handler: ^11.3.1
+  flutter_ringtone_player: ^4.0.0
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

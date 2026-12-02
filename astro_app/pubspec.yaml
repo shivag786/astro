@@ -1,0 +1,28 @@
+name: astro_app
+description: Astrology consultation app - chat and live video call with astrologers.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  intl: any
+  cached_network_image: ^3.4.1
+  agora_rtc_engine: ^6.3.2
+  permission_handler: ^11.3.1
+  flutter_ringtone_player: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

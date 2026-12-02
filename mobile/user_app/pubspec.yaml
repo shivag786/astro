@@ -1,0 +1,34 @@
+name: dharmsetu_user
+description: DharmSetu - Mandir, Live Darshan, E-Pooja, Donation, Mantra & Bhajan, Horoscope, Pandit chat & video call.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dharm_core:
+    path: ../dharm_core
+  provider: ^6.1.2
+  intl: any
+  cached_network_image: ^3.4.1
+  agora_rtc_engine: ^6.3.2
+  permission_handler: ^11.3.1
+  url_launcher: ^6.3.0
+  image_picker: ^1.1.2
+  shared_preferences: ^2.3.2
+  just_audio: ^0.10.4
+  youtube_player_iframe: ^5.2.1
+  webview_flutter: ^4.14.1
+  webview_flutter_android: ^4.14.1
+  share_plus: ^13.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
